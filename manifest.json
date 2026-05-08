@@ -2,7 +2,7 @@
   "name": "Mileage Tracker",
   "short_name": "Mileage",
   "description": "Private GPS mileage tracker",
-  "start_url": "/index.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0F6E56",
